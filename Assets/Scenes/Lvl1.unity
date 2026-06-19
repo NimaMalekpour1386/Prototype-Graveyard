@@ -382,9 +382,24 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!212 &542862719 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: -7104929430185722755, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &630261823 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3485737654508255422, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &630261826 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: -2101945498518201042, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &675281500 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 1609719090194301641, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
   m_PrefabInstance: {fileID: 871476798}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &704105853
@@ -477,6 +492,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &715553697 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: -7748447088069931754, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &871476798
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -775,6 +795,36 @@ PrefabInstance:
 --- !u!4 &871476799 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -7552582706839291426, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &939893949 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 9136478152381622160, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &962943326 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 1364472733922616041, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &1109342302 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 3419439924162732536, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &1118757769 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: -8141520909663679677, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &1148939374 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 2448512923546049269, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &1206033144 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: -5636540699752878461, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
   m_PrefabInstance: {fileID: 871476798}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1225683309
@@ -1345,6 +1395,11 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 5865405206985288024, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
   m_PrefabInstance: {fileID: 871476798}
   m_PrefabAsset: {fileID: 0}
+--- !u!212 &1324487209 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: -3265906580959103738, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1331850040
 GameObject:
   m_ObjectHideFlags: 0
@@ -1538,6 +1593,16 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &1405502796 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 2023212197251878473, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &1429073205 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 2659464202151153120, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1466017981
 GameObject:
   m_ObjectHideFlags: 0
@@ -1628,6 +1693,11 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!212 &1469820704 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 5320740118098569827, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1676099698
 GameObject:
   m_ObjectHideFlags: 0
@@ -1996,6 +2066,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8780e60440c0c5a4eb34975fa3b9fd29, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::player
+  myPlayerSprite:
+  - {fileID: 1148939374}
+  - {fileID: 1469820704}
+  - {fileID: 1405502796}
+  - {fileID: 1118757769}
+  - {fileID: 962943326}
+  - {fileID: 939893949}
+  - {fileID: 542862719}
+  - {fileID: 1941796047}
+  - {fileID: 715553697}
+  - {fileID: 2107423561}
+  - {fileID: 1206033144}
+  - {fileID: 2080684241}
+  - {fileID: 675281500}
+  - {fileID: 1324487209}
+  - {fileID: 630261826}
+  - {fileID: 1429073205}
+  - {fileID: 1109342302}
   health: 100
   health_image: {fileID: 2110506313}
   cam_anim: {fileID: 519420033}
@@ -2007,6 +2095,7 @@ MonoBehaviour:
   umbrella_off: {fileID: 1324487207}
   is_jump: 0
   live: 1
+  damage: 0
   background: {fileID: 1354969740}
 --- !u!1 &1916170290
 GameObject:
@@ -2134,6 +2223,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::move_texture
   offset_speed: 0.05
+--- !u!212 &1941796047 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: -4779227238917760977, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1986762420
 GameObject:
   m_ObjectHideFlags: 0
@@ -3340,6 +3434,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::move_texture
   offset_speed: 0.05
+--- !u!212 &2080684241 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: -8250169266279454816, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &2107423561 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: -5620952734491634295, guid: b3bf3727efe46d540b965ae7c0becc9c, type: 3}
+  m_PrefabInstance: {fileID: 871476798}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2110506311
 GameObject:
   m_ObjectHideFlags: 0
