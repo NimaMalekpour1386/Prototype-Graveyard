@@ -6,6 +6,7 @@ TagManager:
   tags:
   - enemy
   - damage colider
+  - item
   layers:
   - Default
   - TransparentFX
@@ -57,6 +58,9 @@ TagManager:
     locked: 0
   - name: enemy object
     uniqueID: 26267609
+    locked: 0
+  - name: item
+    uniqueID: 3805009191
     locked: 0
   m_RenderingLayers:
   - Default

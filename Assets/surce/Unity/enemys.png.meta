@@ -143,15 +143,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: enemys_0
+      name: wing1_bird_1
       rect:
         serializedVersion: 2
-        x: 488
-        y: 2301
-        width: 353
-        height: 652
+        x: 484
+        y: 2299
+        width: 361
+        height: 656
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -165,15 +165,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemys_1
+      name: wing2_bird_1
       rect:
         serializedVersion: 2
-        x: 1048
-        y: 2301
-        width: 281
-        height: 532
+        x: 1047
+        y: 2299
+        width: 284
+        height: 535
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -187,15 +187,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemys_2
+      name: butterfly
       rect:
         serializedVersion: 2
-        x: 2005
-        y: 1942
-        width: 149
-        height: 890
+        x: 2001
+        y: 1938
+        width: 155
+        height: 896
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -209,15 +209,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemys_3
+      name: wing1_butterfly
       rect:
         serializedVersion: 2
-        x: 2535
-        y: 1678
-        width: 648
-        height: 1275
+        x: 2532
+        y: 1675
+        width: 656
+        height: 1282
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -231,15 +231,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemys_4
+      name: winf2_butterfly
       rect:
         serializedVersion: 2
-        x: 3353
-        y: 1661
-        width: 649
-        height: 1282
+        x: 3351
+        y: 1657
+        width: 655
+        height: 1290
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -253,15 +253,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemys_5
+      name: ballon
       rect:
         serializedVersion: 2
-        x: 4277
-        y: 203
-        width: 2309
-        height: 3073
+        x: 4276
+        y: 200
+        width: 2310
+        height: 3081
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -275,15 +275,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemys_6
+      name: bird_1
       rect:
         serializedVersion: 2
-        x: 221
-        y: 1692
-        width: 888
-        height: 208
+        x: 218
+        y: 1689
+        width: 893
+        height: 213
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -297,15 +297,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemys_7
+      name: wing1_bird_2
       rect:
         serializedVersion: 2
-        x: 246
-        y: 1123
-        width: 417
-        height: 347
+        x: 243
+        y: 1119
+        width: 425
+        height: 354
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -319,15 +319,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemys_8
+      name: wing2_bird_2
       rect:
         serializedVersion: 2
-        x: 744
-        y: 1123
-        width: 446
-        height: 369
+        x: 743
+        y: 1119
+        width: 450
+        height: 375
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -341,15 +341,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemys_9
+      name: rock
       rect:
         serializedVersion: 2
-        x: 1729
-        y: 323
-        width: 847
-        height: 865
+        x: 1724
+        y: 321
+        width: 854
+        height: 872
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -363,15 +363,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: enemys_10
+      name: bird_2
       rect:
         serializedVersion: 2
-        x: 246
-        y: 717
-        width: 683
-        height: 269
+        x: 243
+        y: 715
+        width: 687
+        height: 276
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -388,7 +388,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 129035a96e67bc442ad7152865ec5965
     internalID: 0
     vertices: []
     indices: 
@@ -396,19 +396,22 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      enemys_0: -6320702428000729782
-      enemys_1: 2707238264182358858
-      enemys_10: 1023385645411669765
-      enemys_2: 1631447054784162682
-      enemys_3: -6527362940278613720
-      enemys_4: 3975860507508856927
-      enemys_5: 5815122876061645739
-      enemys_6: -7769034310534130739
-      enemys_7: 5360782815548931027
-      enemys_8: -1402325871165977728
-      enemys_9: -1866006174342451833
+      ballon: 5815122876061645739
+      bird_1: -7769034310534130739
+      bird_2: 1023385645411669765
+      butterfly: 1631447054784162682
+      c: 1631447054784162682
+      rock: -1866006174342451833
+      winf2_butterfly: 3975860507508856927
+      wing1_bird_1: -6320702428000729782
+      wing1_bird_2: 5360782815548931027
+      wing1_butterfly: -6527362940278613720
+      wing2_bird_1: 2707238264182358858
+      wing2_bird_2: -1402325871165977728
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

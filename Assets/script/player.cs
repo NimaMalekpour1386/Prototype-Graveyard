@@ -8,13 +8,13 @@ public class player : MonoBehaviour
     public float health = 100;
     public Image health_image;
     Rigidbody2D myRig;
-    public Animator cam_anim;
-    Animator player_anim;
+    public Animator cam_anim, player_anim;
+    public Animator item_animation;
     public float jump_rate, speed;
     public GameObject myCamera;
     public float speed_camera;
     public GameObject umbrella_on, umbrella_off;
-    public bool is_jump, live, damage;
+    public bool is_jump, live, damage, item_show;
     public GameObject background;
     void Start()
     {
@@ -33,6 +33,10 @@ public class player : MonoBehaviour
         else 
         {
             live = true;
+        }
+        if (health > 100) 
+        {
+            health = 100;
         }
 
         health_image.fillAmount = health / 100;
@@ -73,13 +77,11 @@ public class player : MonoBehaviour
 
     public void Click_Donw()
     {
-        Debug.Log("Click_Donw");
         is_jump = true;
     }
 
     public void Click_Up()
     {
-        Debug.Log("Click_Up");
         is_jump = false;
     }
      
@@ -92,6 +94,13 @@ public class player : MonoBehaviour
 
         }
 
+        if (collision.tag == "item")
+        {
+
+            item_animation.Play("show");
+            health += 10;
+
+        }
         
     }
     public void OnTriggerStay2D(Collider2D collision)
